@@ -23,6 +23,29 @@ public class MatrixCalculator {
             }
         }
 
-        System.out.println("Value of A[0][0] just entered = " + matrixA[0][0]);
+        System.out.println("\n--- Enter Matrix B ---");
+        for (int i = 0; i < rows; i++) {
+            for (int j = 0; j < cols; j++) {
+                System.out.print("B[" + i + "][" + j + "] = ");
+                matrixB[i][j] = scanner.nextInt();
+            }
+        }
+
+        System.out.println("\nMatrix A:");
+        for (int i = 0; i < rows; i++) {
+            for (int j = 0; j < cols; j++) {
+                System.out.printf("%5d", matrixA[i][j]);
+            }
+            System.out.println();
+        }
+
+        System.out.println("\nMatrix B:");
+        for (int i = 0; i < rows; i++) {
+            for (int j = 0; j < cols; j++) {
+                System.out.printf("%5d", matrixB[i][j]);
+            }
+            System.out.println();
+        }
+        scanner.close();
     }
 }
