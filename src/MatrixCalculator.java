@@ -60,6 +60,45 @@ public class MatrixCalculator {
             }
             System.out.println();
         }
+        System.out.println("\nRow sums of A:");
+        for (int i = 0; i < rows; i++) {
+            int rowSum = 0;
+            for (int j = 0; j < cols; j++) {
+                rowSum += matrixA[i][j];
+            }
+            System.out.println("Row " + i + ": " + rowSum);
+        }
+
+        System.out.println("\nColumn sums of A:");
+        for (int j = 0; j < cols; j++) {
+            int colSum = 0;
+            for (int i = 0; i < rows; i++) {
+                colSum += matrixA[i][j];
+            }
+            System.out.println("Column " + j + ": " + colSum);
+        }
+
+        int max = matrixA[0][0];
+        int min = matrixA[0][0];
+        int total = 0;
+        for (int i = 0; i < rows; i++) {
+            for (int j = 0; j < cols; j++) {
+                int value = matrixA[i][j];
+                total += value;
+                if (value > max) {
+                    max = value;
+                }
+                if (value < min) {
+                    min = value;
+                }
+            }
+        }
+        double average = (double) total / (rows * cols);
+
+        System.out.println("\nStatistics of Matrix A:");
+        System.out.println("Max: " + max);
+        System.out.println("Min: " + min);
+        System.out.println("Average: " + average);
         scanner.close();
     }
 }
