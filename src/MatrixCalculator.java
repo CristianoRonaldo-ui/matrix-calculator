@@ -46,6 +46,20 @@ public class MatrixCalculator {
             }
             System.out.println();
         }
+        int[][] sum = new int[rows][cols];
+        for (int i = 0; i < rows; i++) {
+            for (int j = 0; j < cols; j++) {
+                sum[i][j] = matrixA[i][j] + matrixB[i][j];
+            }
+        }
+
+        System.out.println("\nA + B:");
+        for (int i = 0; i < rows; i++) {
+            for (int j = 0; j < cols; j++) {
+                System.out.printf("%5d", sum[i][j]);
+            }
+            System.out.println();
+        }
         scanner.close();
     }
 }
